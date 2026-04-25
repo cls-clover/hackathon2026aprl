@@ -1,0 +1,22 @@
+@import 'tailwindcss';
+
+::-webkit-scrollbar {
+  width: 0px;
+}
+
+@font-face {
+  font-family: 'Futura';
+  src: url('../../assets/fonts/Futura_Light-Normal.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@theme {
+  --font-bank: 'Futura', sans-serif;
+}
+
+body {
+  @apply bg-[#222222] text-[#FFC870] font-bank tracking-wide antialiased;
+}
+
+@import 'swiper/css';
+@import 'swiper/css/effect-coverflow';
